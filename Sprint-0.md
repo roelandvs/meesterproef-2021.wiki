@@ -18,4 +18,4 @@ Het gemaakte prototype is op onze [Github pagina](https://github.com/MarvinMiche
 Vervolgens is Marvin verder gegaan met dit prototype verder testen op welke achtergrond geluiden hij op pikt, en hij heeft het prototype verder uitgewerkt.
 
 ## Design for Kinderen onderzoek
-Na het onderzoek en prototypen ben ik verder gegaan met een onderzoek naar de doelgroep. Hierbij was het opvallend dat eigenlijk dezelfde principes gelden voor het designen voor kinderen als voor volwassene. 
+Na het onderzoek en prototypen ben ik verder gegaan met een onderzoek naar de doelgroep. Hierbij was het opvallend dat eigenlijk dezelfde principes gelden voor het designen voor kinderen als voor volwassene. Het onderzoek naar de doelgroep is [hier](https://github.com/MarvinMichel/prapla/wiki/Design-for-Kids) te vinden.
